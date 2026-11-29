@@ -1,0 +1,1 @@
+import{r as e}from"./C-pJUs0A.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Alle berechnen`:`Calculate All`),n=((t={},n={})=>(n.locale??e())===`de`?`Phasenübergang berechnen`:`Calculate Stage Transition`);export{t as n,n as t};

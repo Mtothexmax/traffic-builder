@@ -1,0 +1,1 @@
+import{s as e}from"./CoR20ZvA.js";function t(t){return t.startsWith(`/`)&&!t.startsWith(`//`)?`${e}${t}`:t}function n(t){return!e||!t.startsWith(e)?t:t.slice(e.length)||`/`}export{t as n,n as t};

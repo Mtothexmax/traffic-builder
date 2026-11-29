@@ -1,0 +1,1 @@
+import{r as e}from"./C-pJUs0A.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Schließen`:`Close`);export{t};

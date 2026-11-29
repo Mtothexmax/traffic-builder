@@ -1,0 +1,1 @@
+import{it as e,r as t,rt as n}from"../chunks/CwxdPxhh.js";import{t as r}from"../chunks/CoR20ZvA.js";import"../chunks/xihTtKlq.js";import{n as i}from"../chunks/GtXKtmbu.js";function a(a,o){e(o,!0),t(()=>{r(i(`/topology?tab=preview`),{replaceState:!0})}),n()}export{a as component};

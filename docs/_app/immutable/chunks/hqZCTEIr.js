@@ -1,0 +1,1 @@
+import{r as e}from"./C-pJUs0A.js";var t=((t,n={})=>(n.locale??e())===`de`?`Arm ${t?.leg}`:`Leg ${t?.leg}`),n=((t={},n={})=>(n.locale??e())===`de`?`Sonstige`:`Other`);export{t as n,n as t};

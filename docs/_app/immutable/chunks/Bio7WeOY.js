@@ -1,0 +1,1 @@
+import{r as e}from"./C-pJUs0A.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Phase hinzufügen`:`Add Stage`),n=((t,n={})=>(n.locale??e())===`de`?`Phase ${t?.n} hinzufügen`:`Add Stage ${t?.n}`),r=((t,n={})=>(n.locale??e())===`de`?`Phase ${t?.name} löschen`:`Delete Stage ${t?.name}`);export{n,t as r,r as t};
